@@ -1,14 +1,14 @@
 # Social Media Usage and Emotional Well-Being — Streamlit App
 
 Predicts a user's dominant emotion from social-media usage (tuned Random Forest).
-Capstone project by Mahima J. Patel. train.csv, val.csv, test.csv (datasets), notebook and MDD report PDF are in this folder.
+Capstone project by Mahima J. Patel. train.csv, val.csv, test.csv (datasets), notebook and MDD report word are in this folder.
 
 ## Files in this folder
 - `app.py` — the Streamlit web app (this is what gets deployed)
 - `model.pkl` — ready-trained model, the app works immediately
 - `train_model.py` — retrains `model.pkl` from the dataset (same method as the notebook)
 - `requirements.txt` — Python libraries needed
-- Notebook (.ipynb) and MDD report (.pdf) for submission/viva
+- Notebook (.ipynb) and MDD report (.docx) for submission/viva
 
 ## Run on your laptop (VS Code, Windows)
 1. Install **Python** (python.org, tick "Add Python to PATH") and **VS Code** (code.visualstudio.com) if not already installed.
